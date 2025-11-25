@@ -1,0 +1,11 @@
+Error
+d'Error
+
+Activation
+d'Activation
+
+o=Activation(a*w + b)
+
+w= w-dE/dw
+
+w = w - (o * d'Activation(2ndLayer) * propagate(d'Activation(NEXTLayer) * weight))
